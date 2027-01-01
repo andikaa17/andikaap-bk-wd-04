@@ -17,9 +17,5 @@ class Kategori extends Model
     {
         return $this->hasMany(Event::class);
     }
-    public function index()
-{
-		$categories = Kategori::all();
-		return view('admin.category.index', compact('categories'));
-}
+    
 }
